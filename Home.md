@@ -103,7 +103,7 @@ At typical source code delivery would look like the following:
 | ------------- | ----------------- |  ------------------ | 
 | Appname.schema   | 0.5MB-1 MB   | Export of all objects definition   |
 
-### Provide the DB code(.txt file) in "Teradata" folder under source code directory
+* Provide the DB code(.txt file) in "Teradata" folder under source code directory
 
 ### Pre-processors for UAs/UIs
 
