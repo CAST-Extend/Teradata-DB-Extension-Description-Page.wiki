@@ -12,13 +12,11 @@ The Extension should be used in the following situation:
 * This extension will process the Teradata DB DDL statements and generates output as an Oracle DB cast extractor delivery output format  .
 
 ## 1.1 Version
- 
 * Version: 1.0.0
 * Date: 15 Nov 2016 
 * Key notes: Base Version
 
 ## 1.2 Use Cases
-
 * Technology: Teradata
 * Techno type: DB
 * KD: Yes
@@ -41,7 +39,6 @@ The following table gives list of CAST AIP configuration where Extension has be
 Nothing Specific
  
 ## 2.3 Recent Implementation
- 
 * Date: November 2016
 * Cast version: 7.3.x
 * Extension version: v1.0.0
@@ -159,6 +156,4 @@ No planned activities
 Only PREPROCESSOR is present which converts Teradata DB code to "Oracle Extractor delivery output" format.
 
 # 8. Version of Documentation Used
-Version 2.1 of "Extension - Template description page" is used for this document.
-
- 
+Version 2.1 of "Extension - Template description page" is used for this document. 
